@@ -1,7 +1,7 @@
-## Hi there 👋
-- 🔭 I’m currently working on creating some personal python projects to show prosepctive employers
-- 🌱 I’m currently learning python
-- 💬 Ask me about my best fish story
+## Hi! I'm Alden Blackman
+- 🔭 I’m currently working on energy market analysis for my coursework in the MEng Program at Dartmouth
+🌱 I'm currently learning optimization modeling and statistical analysis as an MEng student in Operations and Systems Engineering at Dartmouth
+💬 Ask me about electricity markets, building electrification, or my best fish story
 - 📫 How to reach me: email: aldenb467287@gmail.com
 - 😄 Pronouns: he/him
 
